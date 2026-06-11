@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/2019/acpMenu.xsd">
+	<import>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop">
+			<parent>wcf.acp.menu.link.content</parent>
+			<showorder>100</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.product.list">
+			<controller>wcf\acp\page\ProductListPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canManageProducts</permissions>
+			<showorder>1</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.product.add">
+			<controller>wcf\acp\form\ProductAddForm</controller>
+			<parent>wcf.acp.menu.link.wbb.shop.product.list</parent>
+			<permissions>admin.shop.canManageProducts</permissions>
+			<icon>plus</icon>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.category.list">
+			<controller>wcf\acp\page\CategoryListPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canManageProducts</permissions>
+			<showorder>2</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.category.add">
+			<controller>wcf\acp\form\CategoryAddForm</controller>
+			<parent>wcf.acp.menu.link.wbb.shop.category.list</parent>
+			<permissions>admin.shop.canManageProducts</permissions>
+			<icon>plus</icon>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.order.list">
+			<controller>wcf\acp\page\OrderListPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canManageOrders</permissions>
+			<showorder>3</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.coupon.list">
+			<controller>wcf\acp\page\CouponListPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canManageCoupons</permissions>
+			<showorder>4</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.coupon.add">
+			<controller>wcf\acp\form\CouponAddForm</controller>
+			<parent>wcf.acp.menu.link.wbb.shop.coupon.list</parent>
+			<permissions>admin.shop.canManageCoupons</permissions>
+			<icon>plus</icon>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.membership.list">
+			<controller>wcf\acp\page\MembershipListPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canManageMemberships</permissions>
+			<showorder>5</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.membership.add">
+			<controller>wcf\acp\form\MembershipAddForm</controller>
+			<parent>wcf.acp.menu.link.wbb.shop.membership.list</parent>
+			<permissions>admin.shop.canManageMemberships</permissions>
+			<icon>plus</icon>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.review.list">
+			<controller>wcf\acp\page\ProductReviewListPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canManageProducts</permissions>
+			<showorder>7</showorder>
+		</acpmenuitem>
+		<acpmenuitem name="wcf.acp.menu.link.wbb.shop.importer">
+			<controller>wcf\acp\page\VieCodeImportPage</controller>
+			<parent>wcf.acp.menu.link.wbb.shop</parent>
+			<permissions>admin.shop.canImport</permissions>
+			<showorder>6</showorder>
+		</acpmenuitem>
+	</import>
+</data>
