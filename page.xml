@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/2019/page.xsd">
+	<import>
+		<page identifier="de.wbbsupport.wsc.shop.ProductList">
+			<pageType>system</pageType>
+			<controller>wcf\page\ProductListPage</controller>
+			<name language="de">Shop</name>
+			<name language="en">Shop</name>
+			<publicAccess>1</publicAccess>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Shop</title>
+			</content>
+			<content language="en">
+				<title>Shop</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.ProductDetail">
+			<pageType>system</pageType>
+			<controller>wcf\page\ProductDetailPage</controller>
+			<name language="de">Produkt</name>
+			<name language="en">Product</name>
+			<publicAccess>1</publicAccess>
+			<requireObjectID>1</requireObjectID>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Produkt</title>
+			</content>
+			<content language="en">
+				<title>Product</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.ProductDownload">
+			<pageType>system</pageType>
+			<controller>wcf\page\ProductDownloadPage</controller>
+			<name language="de">Produkt-Download</name>
+			<name language="en">Product Download</name>
+			<publicAccess>1</publicAccess>
+			<requireObjectID>1</requireObjectID>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canPurchase</permissions>
+			<content language="de">
+				<title>Produkt-Download</title>
+			</content>
+			<content language="en">
+				<title>Product Download</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.Cart">
+			<pageType>system</pageType>
+			<controller>wcf\page\CartPage</controller>
+			<name language="de">Warenkorb</name>
+			<name language="en">Cart</name>
+			<publicAccess>1</publicAccess>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Warenkorb</title>
+			</content>
+			<content language="en">
+				<title>Cart</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.Checkout">
+			<pageType>system</pageType>
+			<controller>wcf\page\CheckoutPage</controller>
+			<name language="de">Kasse</name>
+			<name language="en">Checkout</name>
+			<publicAccess>1</publicAccess>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Kasse</title>
+			</content>
+			<content language="en">
+				<title>Checkout</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.CustomerArea">
+			<pageType>system</pageType>
+			<controller>wcf\page\CustomerAreaPage</controller>
+			<name language="de">Kundenbereich</name>
+			<name language="en">Customer Area</name>
+			<publicAccess>1</publicAccess>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Kundenbereich</title>
+			</content>
+			<content language="en">
+				<title>Customer Area</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.InvoiceDownload">
+			<pageType>system</pageType>
+			<controller>wcf\page\InvoiceDownloadPage</controller>
+			<name language="de">Rechnung herunterladen</name>
+			<name language="en">Download Invoice</name>
+			<publicAccess>1</publicAccess>
+			<requireObjectID>1</requireObjectID>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Rechnung herunterladen</title>
+			</content>
+			<content language="en">
+				<title>Download Invoice</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.ProductSubpageDetail">
+			<pageType>system</pageType>
+			<controller>wcf\page\ProductSubpageDetailPage</controller>
+			<name language="de">Produkt-Unterseite</name>
+			<name language="en">Product Subpage</name>
+			<publicAccess>1</publicAccess>
+			<requireObjectID>1</requireObjectID>
+			<options>wbb_shop_enabled</options>
+			<permissions>user.shop.canViewShop</permissions>
+			<content language="de">
+				<title>Produkt-Unterseite</title>
+			</content>
+			<content language="en">
+				<title>Product Subpage</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.ProductImageFile">
+			<pageType>system</pageType>
+			<controller>wcf\page\ProductImageFilePage</controller>
+			<name language="de">Produktbild</name>
+			<name language="en">Product Image</name>
+			<publicAccess>1</publicAccess>
+			<options>wbb_shop_enabled</options>
+			<content language="de">
+				<title>Produktbild</title>
+			</content>
+			<content language="en">
+				<title>Product Image</title>
+			</content>
+		</page>
+		<page identifier="de.wbbsupport.wsc.shop.PackageServer">
+			<pageType>system</pageType>
+			<controller>wcf\page\PackageServerPage</controller>
+			<name language="de">Paketserver</name>
+			<name language="en">Package Server</name>
+			<publicAccess>1</publicAccess>
+			<options>wbb_shop_enabled</options>
+			<content language="de">
+				<title>Paketserver</title>
+			</content>
+			<content language="en">
+				<title>Package Server</title>
+			</content>
+		</page>
+	</import>
+</data>

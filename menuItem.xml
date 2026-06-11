@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/2019/menuItem.xsd">
+	<import>
+		<item identifier="de.wbbsupport.wsc.shop.Shop">
+			<menu>com.woltlab.wcf.MainMenu</menu>
+			<title language="de">Shop</title>
+			<title language="en">Shop</title>
+			<page>de.wbbsupport.wsc.shop.ProductList</page>
+			<showorder>100</showorder>
+		</item>
+		<item identifier="de.wbbsupport.wsc.shop.CustomerArea">
+			<menu>com.woltlab.wcf.MainMenu</menu>
+			<title language="de">Kundenbereich</title>
+			<title language="en">Customer Area</title>
+			<page>de.wbbsupport.wsc.shop.CustomerArea</page>
+			<showorder>101</showorder>
+		</item>
+		<item identifier="de.wbbsupport.wsc.shop.Cart">
+			<menu>com.woltlab.wcf.MainMenu</menu>
+			<title language="de">Warenkorb</title>
+			<title language="en">Cart</title>
+			<page>de.wbbsupport.wsc.shop.Cart</page>
+			<showorder>102</showorder>
+		</item>
+	</import>
+</data>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/2019/option.xsd">
+	<import>
+		<categories>
+			<category name="wbb_shop">
+				<parent>general</parent>
+				<showorder>999</showorder>
+			</category>
+			<category name="wbb_shop_payment">
+				<parent>wbb_shop</parent>
+			</category>
+			<category name="wbb_shop_bank">
+				<parent>wbb_shop</parent>
+			</category>
+			<category name="wbb_shop_invoice">
+				<parent>wbb_shop</parent>
+			</category>
+		</categories>
+		<options>
+			<option name="wbb_shop_enabled">
+				<categoryname>wbb_shop</categoryname>
+				<optiontype>boolean</optiontype>
+				<defaultvalue>1</defaultvalue>
+			</option>
+			<option name="wbb_shop_shop_name">
+				<categoryname>wbb_shop</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[WBB Support Shop]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_package_storage_path">
+				<categoryname>wbb_shop</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_viecode_package_path">
+				<categoryname>wbb_shop</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_image_storage_path">
+				<categoryname>wbb_shop</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_viecode_image_path">
+				<categoryname>wbb_shop</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_paypal_client_id">
+				<categoryname>wbb_shop_payment</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_paypal_client_secret">
+				<categoryname>wbb_shop_payment</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_paypal_sandbox">
+				<categoryname>wbb_shop_payment</categoryname>
+				<optiontype>boolean</optiontype>
+				<defaultvalue>1</defaultvalue>
+			</option>
+			<option name="wbb_shop_bank_account_holder">
+				<categoryname>wbb_shop_bank</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_bank_iban">
+				<categoryname>wbb_shop_bank</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_bank_bic">
+				<categoryname>wbb_shop_bank</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_bank_name">
+				<categoryname>wbb_shop_bank</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_tax_rate">
+				<categoryname>wbb_shop_invoice</categoryname>
+				<optiontype>integer</optiontype>
+				<defaultvalue>1900</defaultvalue>
+			</option>
+			<option name="wbb_shop_invoice_prefix">
+				<categoryname>wbb_shop_invoice</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[INV]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_invoice_company_name">
+				<categoryname>wbb_shop_invoice</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_invoice_company_address">
+				<categoryname>wbb_shop_invoice</categoryname>
+				<optiontype>textarea</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_invoice_vat_id">
+				<categoryname>wbb_shop_invoice</categoryname>
+				<optiontype>text</optiontype>
+				<defaultvalue><![CDATA[]]></defaultvalue>
+			</option>
+			<option name="wbb_shop_invoice_counter">
+				<categoryname>wbb_shop_invoice</categoryname>
+				<optiontype>integer</optiontype>
+				<defaultvalue>0</defaultvalue>
+				<hidden>1</hidden>
+			</option>
+		</options>
+	</import>
+</data>

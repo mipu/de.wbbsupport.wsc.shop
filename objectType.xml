@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data xmlns="http://www.woltlab.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.woltlab.com http://www.woltlab.com/XSD/2019/objectType.xsd">
+	<import>
+		<type>
+			<name>de.wbbsupport.wsc.shop.product.description</name>
+			<definitionname>com.woltlab.wcf.message</definitionname>
+		</type>
+		<type>
+			<name>de.wbbsupport.wsc.shop.product.subpage</name>
+			<definitionname>com.woltlab.wcf.message</definitionname>
+		</type>
+		<type>
+			<name>de.wbbsupport.wsc.shop.likeableProduct</name>
+			<definitionname>com.woltlab.wcf.like.likeableObject</definitionname>
+			<classname>wcf\data\product\LikeableProductProvider</classname>
+		</type>
+		<type>
+			<name>de.wbbsupport.wsc.shop.box.newestProducts</name>
+			<definitionname>com.woltlab.wcf.boxController</definitionname>
+			<classname>wcf\system\box\NewestProductsBoxController</classname>
+		</type>
+		<type>
+			<name>de.wbbsupport.wsc.shop.box.mostDownloaded</name>
+			<definitionname>com.woltlab.wcf.boxController</definitionname>
+			<classname>wcf\system\box\MostDownloadedProductsBoxController</classname>
+		</type>
+		<type>
+			<name>de.wbbsupport.wsc.shop.box.mostSold</name>
+			<definitionname>com.woltlab.wcf.boxController</definitionname>
+			<classname>wcf\system\box\MostSoldProductsBoxController</classname>
+		</type>
+		<type>
+			<name>de.wbbsupport.wsc.shop.box.productReviews</name>
+			<definitionname>com.woltlab.wcf.boxController</definitionname>
+			<classname>wcf\system\box\ProductReviewsBoxController</classname>
+		</type>
+	</import>
+</data>
